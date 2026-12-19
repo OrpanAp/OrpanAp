@@ -43,97 +43,163 @@ My GitHub reflects hands-on work across full-stack web development, backend engi
 
 ## Featured projects
 
-A curated selection of projects that best show the areas I build in. Each repository contains its own implementation details and setup instructions.
+A selection of projects demonstrating different areas of software development. The layout is intentionally single-column so it remains readable on GitHub mobile, narrow screens, and desktop.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎵 Kuvio — Music &amp; Video Player</h3>
-      <strong>Local-first Android media player · Flutter / Dart</strong>
-      <p>A Flutter media player for on-device music and video libraries, with background scanning, playback queues, subtitle and track selection, a 10-band equalizer, five visualizers, playback history, Android notifications, lock-screen controls, and picture-in-picture.</p>
-      <p><strong>Stack:</strong> Flutter · Dart · media_kit · libmpv · Kotlin platform integration</p>
-      <a href="https://github.com/OrpanAp/kuvio-player-flutter">Source code &amp; project details</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ TaskFlow AI</h3>
-      <strong>AI-assisted task management · Laravel</strong>
-      <p>A task dashboard and JSON API where users can generate a task proposal with local AI, review it, and choose whether to save it. Includes authentication, task ownership, filtering, pagination, rate limiting, and automated tests.</p>
-      <p><strong>Stack:</strong> Laravel 13 · PHP 8.4 · PostgreSQL · Sanctum · Ollama · Docker · Pest</p>
-      <a href="https://github.com/OrpanAp/taskflow-api">Repository &amp; setup guide</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 R.A.I.N. — Local AI Assistant</h3>
-      <strong>Local-first chat and coding-agent experiment</strong>
-      <p>A zero-dependency Node.js chat application designed to work with local model servers. Includes an offline/online network guard and a workspace-based coding-agent workflow with approval prompts for file writes and commands.</p>
-      <p><strong>Stack:</strong> Node.js · JavaScript · HTTP · Local model APIs · Automated tests</p>
-      <a href="https://github.com/OrpanAp/Reasonable-Assistant-for-Innovative-Niche-AI">Explore R.A.I.N.</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🩺 Doctor Tracker</h3>
-      <strong>Full-stack management application</strong>
-      <p>A management dashboard for doctor and patient workflows, with searchable directories, pagination, assignments, and dashboard metrics.</p>
-      <p><strong>Stack:</strong> Next.js · React · Tailwind CSS · Express · MongoDB</p>
-      <a href="https://doctor-tracker-sage.vercel.app/">Live application</a> · <a href="https://github.com/OrpanAp/doctor-tracker">Source code</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔐 Secure Notes API</h3>
-      <strong>Backend security and access control</strong>
-      <p>A REST API exploring password hashing, JWT authentication, role-based authorization, private note CRUD, pagination, MongoDB indexes, admin endpoints, and automated tests.</p>
-      <p><strong>Stack:</strong> Node.js · Express · MongoDB · Mongoose · Jest · Supertest</p>
-      <a href="https://github.com/OrpanAp/secure-notes-app">Source code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>👥 React + Express User App</h3>
-      <strong>Full-stack authentication and administration</strong>
-      <p>A React interface backed by Express and MySQL, with persistent sessions, role-based authorization, CSRF protection, rate limiting, and administrator user-management workflows.</p>
-      <p><strong>Stack:</strong> React · Express · MySQL · Sessions · CSRF</p>
-      <a href="https://github.com/OrpanAp/react-express-user-app">Source code</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🗂️ Personal Portfolio CMS</h3>
-      <strong>PHP website with custom MVC-style architecture</strong>
-      <p>A dynamic portfolio site with a protected admin panel for projects, categories, technologies, profile settings, and CV handling.</p>
-      <p><strong>Stack:</strong> PHP 8.2+ · PDO · MySQL / MariaDB · JavaScript</p>
-      <a href="https://alex-purification.page.gd/">Live website</a> · <a href="https://github.com/OrpanAp/portfolio">Source code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚙️ P.O.W.E.R. 2.0</h3>
-      <strong>Custom Node.js framework experiment</strong>
-      <p>A framework project exploring routing, MVC-style organization, server-rendered views, sessions, security controls, database tooling, and command-line workflows.</p>
-      <p><strong>Stack:</strong> Node.js · JavaScript</p>
-      <a href="https://github.com/OrpanAp/power-2.0">Source code</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧩 P.O.W.E.R. Engine</h3>
-      <strong>Browser runtime and templating experiment</strong>
-      <p>A lightweight client-side runtime exploring route-driven navigation, HTML fragment templates, interpolation, reusable includes, and the History API.</p>
-      <p><strong>Stack:</strong> JavaScript · HTML · CSS · Browser APIs</p>
-      <a href="https://orpanap.github.io/Custom-web-templating-framework--Power-Engine--simplified/">Live demo</a> · <a href="https://github.com/OrpanAp/Custom-web-templating-framework--Power-Engine--simplified">Source code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📝 Django Blog</h3>
-      <strong>Database-driven publishing platform</strong>
-      <p>A blog application with authentication, post and category management, comments, media uploads, search, and an administrative workflow.</p>
-      <p><strong>Stack:</strong> Python · Django · SQLite · Bootstrap</p>
-      <a href="https://devalex.pythonanywhere.com/">Live application</a> · <a href="https://github.com/OrpanAp/Blog_django">Source code</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎬 CineStream</h3>
-      <strong>API-powered movie discovery UI</strong>
-      <p>A responsive React movie browser with debounced search, pagination, ratings, loading states, and reusable components.</p>
-      <p><strong>Stack:</strong> React · Vite · Tailwind CSS · TMDB API</p>
-      <a href="https://github.com/OrpanAp/movie_website">Source code</a>
-    </td>
-  </tr>
-</table>
+---
+
+### 🎵 Kuvio — Music & Video Player
+
+**Local-first Android media player · Flutter / Dart**
+
+A Flutter media player for on-device music and video libraries, with background scanning, playback queues, subtitle and track selection, a 10-band equalizer, five visualizers, playback history, Android notifications, lock-screen controls, and picture-in-picture.
+
+<sub>**TECHNOLOGIES**</sub>
+
+`Flutter` `Dart` `media_kit` `libmpv` `Kotlin platform integration`
+
+[**View source code and project details →**](https://github.com/OrpanAp/kuvio-player-flutter)
+
+---
+
+### ⚡ TaskFlow AI
+
+**AI-assisted task management · Laravel**
+
+A task dashboard and JSON API where users can generate a task proposal with local AI, review it, and choose whether to save it. Includes authentication, task ownership, filtering, pagination, rate limiting, and automated tests.
+
+<sub>**TECHNOLOGIES**</sub>
+
+`Laravel 13` `PHP 8.4` `PostgreSQL` `Sanctum` `Ollama` `Docker` `Pest`
+
+[**View repository and setup guide →**](https://github.com/OrpanAp/taskflow-api)
+
+---
+
+### 🧠 R.A.I.N. — Local AI Assistant
+
+**Local-first chat and coding-agent experiment**
+
+A zero-dependency Node.js chat application designed to work with local model servers. Includes an offline/online network guard and a workspace-based coding-agent workflow with approval prompts for file writes and commands.
+
+<sub>**TECHNOLOGIES**</sub>
+
+`Node.js` `JavaScript` `HTTP` `Local model APIs` `Automated tests`
+
+[**Explore R.A.I.N. →**](https://github.com/OrpanAp/Reasonable-Assistant-for-Innovative-Niche-AI)
+
+---
+
+### 🩺 Doctor Tracker
+
+**Full-stack management application**
+
+A management dashboard for doctor and patient workflows, with searchable directories, pagination, assignments, and dashboard metrics.
+
+<sub>**TECHNOLOGIES**</sub>
+
+`Next.js` `React` `Tailwind CSS` `Express` `MongoDB`
+
+[**Live application**](https://doctor-tracker-sage.vercel.app/) · [**Source code**](https://github.com/OrpanAp/doctor-tracker)
+
+---
+
+### 🔐 Secure Notes API
+
+**Backend security and access control**
+
+A REST API exploring password hashing, JWT authentication, role-based authorization, private note CRUD, pagination, MongoDB indexes, admin endpoints, and automated tests.
+
+<sub>**TECHNOLOGIES**</sub>
+
+`Node.js` `Express` `MongoDB` `Mongoose` `Jest` `Supertest`
+
+[**View source code →**](https://github.com/OrpanAp/secure-notes-app)
+
+---
+
+### 👥 React + Express User App
+
+**Full-stack authentication and administration**
+
+A React interface backed by Express and MySQL, with persistent sessions, role-based authorization, CSRF protection, rate limiting, and administrator user-management workflows.
+
+<sub>**TECHNOLOGIES**</sub>
+
+`React` `Express` `MySQL` `Sessions` `CSRF`
+
+[**View source code →**](https://github.com/OrpanAp/react-express-user-app)
+
+---
+
+### 🗂️ Personal Portfolio CMS
+
+**PHP website with custom MVC-style architecture**
+
+A dynamic portfolio site with a protected admin panel for projects, categories, technologies, profile settings, and CV handling.
+
+<sub>**TECHNOLOGIES**</sub>
+
+`PHP 8.2+` `PDO` `MySQL / MariaDB` `JavaScript`
+
+[**Live website**](https://alex-purification.page.gd/) · [**Source code**](https://github.com/OrpanAp/portfolio)
+
+---
+
+### ⚙️ P.O.W.E.R. 2.0
+
+**Custom Node.js framework experiment**
+
+A framework project exploring routing, MVC-style organization, server-rendered views, sessions, security controls, database tooling, and command-line workflows.
+
+<sub>**TECHNOLOGIES**</sub>
+
+`Node.js` `JavaScript`
+
+[**View source code →**](https://github.com/OrpanAp/power-2.0)
+
+---
+
+### 🧩 P.O.W.E.R. Engine
+
+**Browser runtime and templating experiment**
+
+A lightweight client-side runtime exploring route-driven navigation, HTML fragment templates, interpolation, reusable includes, and the History API.
+
+<sub>**TECHNOLOGIES**</sub>
+
+`JavaScript` `HTML` `CSS` `Browser APIs`
+
+[**Live demo**](https://orpanap.github.io/Custom-web-templating-framework--Power-Engine--simplified/) · [**Source code**](https://github.com/OrpanAp/Custom-web-templating-framework--Power-Engine--simplified)
+
+---
+
+### 📝 Django Blog
+
+**Database-driven publishing platform**
+
+A blog application with authentication, post and category management, comments, media uploads, search, and an administrative workflow.
+
+<sub>**TECHNOLOGIES**</sub>
+
+`Python` `Django` `SQLite` `Bootstrap`
+
+[**Live application**](https://devalex.pythonanywhere.com/) · [**Source code**](https://github.com/OrpanAp/Blog_django)
+
+---
+
+### 🎬 CineStream
+
+**API-powered movie discovery UI**
+
+A responsive React movie browser with debounced search, pagination, ratings, loading states, and reusable components.
+
+<sub>**TECHNOLOGIES**</sub>
+
+`React` `Vite` `Tailwind CSS` `TMDB API`
+
+[**View source code →**](https://github.com/OrpanAp/movie_website)
+
+---
 
 ## More projects
 
