@@ -4,7 +4,7 @@
 
 ### Building useful software. Learning deeply. Improving with every release.
 
-I build web applications, APIs, database-backed systems, developer tools, and local-first AI experiments.
+I build web applications, APIs, database-backed systems, cross-platform mobile applications, developer tools, and local-first AI experiments.
 
 <p>
   <a href="https://alex-purification.page.gd/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore%20my%20work-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -25,6 +25,7 @@ I'm **Alex Purification**, a developer who enjoys building software end to end: 
 My GitHub reflects hands-on work across full-stack web development, backend engineering, custom web tooling, and AI-assisted applications. I value clear code, practical features, security-conscious implementation, and documentation that helps another developer run and understand a project.
 
 - **Current direction:** JavaScript / TypeScript, React, Node.js, and Express
+- **Mobile development:** Dart and Flutter; building Android-focused applications
 - **Backend toolkit:** PHP, Laravel, Python, Django, REST APIs
 - **Data:** MySQL / MariaDB, PostgreSQL, MongoDB / Mongoose, SQLite
 - **Engineering interests:** API design, authentication and authorization, testing, data modeling, application architecture
@@ -34,7 +35,7 @@ My GitHub reflects hands-on work across full-stack web development, backend engi
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,php,laravel,python,django,mongodb,mysql,postgres,sqlite,html,css,tailwind,bootstrap,git,github,docker&perline=7" alt="JavaScript, TypeScript, React, Next.js, Node.js, Express, PHP, Laravel, Python, Django, MongoDB, MySQL, PostgreSQL, SQLite, HTML, CSS, Tailwind CSS, Bootstrap, Git, GitHub, and Docker" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,dart,flutter,php,laravel,python,django,mongodb,mysql,postgres,sqlite,html,css,tailwind,bootstrap,git,github,docker&perline=7" alt="JavaScript, TypeScript, React, Next.js, Node.js, Express, Dart, Flutter, PHP, Laravel, Python, Django, MongoDB, MySQL, PostgreSQL, SQLite, HTML, CSS, Tailwind CSS, Bootstrap, Git, GitHub, and Docker" />
 
 </div>
 
@@ -46,6 +47,13 @@ A curated selection of projects that best show the areas I build in. Each reposi
 
 <table>
   <tr>
+    <td width="50%" valign="top">
+      <h3>🎵 Kuvio — Music &amp; Video Player</h3>
+      <strong>Local-first Android media player · Flutter / Dart</strong>
+      <p>A Flutter media player for on-device music and video libraries, with background scanning, playback queues, subtitle and track selection, a 10-band equalizer, five visualizers, playback history, Android notifications, lock-screen controls, and picture-in-picture.</p>
+      <p><strong>Stack:</strong> Flutter · Dart · media_kit · libmpv · Kotlin platform integration</p>
+      <a href="https://github.com/OrpanAp/kuvio-player-flutter">Source code &amp; project details</a>
+    </td>
     <td width="50%" valign="top">
       <h3>⚡ TaskFlow AI</h3>
       <strong>AI-assisted task management · Laravel</strong>
