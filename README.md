@@ -174,7 +174,7 @@ A responsive React movie browser with debounced search, pagination, ratings, loa
 ## ◈ GitHub performance
 
 <div align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=OrpanAp&bg_color=0b1220&color=5eead4&line=2dd4bf&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=OrpanAp&bg_color=0b1220&color=5eead4&line=2dd4bf&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" />
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=OrpanAp&show_icons=true&hide_border=true&rank_icon=github&bg_color=0b1220&title_color=5eead4&text_color=cbd5e1&icon_color=2dd4bf" alt="GitHub statistics" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OrpanAp&layout=compact&hide_border=true&bg_color=0b1220&title_color=5eead4&text_color=cbd5e1" alt="Most-used languages" />
 <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=OrpanAp&hide_border=true&background=0B1220&ring=5EEAD4&fire=2DD4BF&currStreakLabel=5EEAD4&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub contribution streak" />
